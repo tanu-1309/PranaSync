@@ -1,0 +1,82 @@
+/* Home: the body figure, the heart and the circulation, and the scores. */
+.bm-scores { list-style: none; padding: 0; margin: 16px 0 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.bm-scores li { border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; background: var(--surface); box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 2px; }
+.bm-scores small { color: var(--ink-3); font-size: 13.5px; } .bm-scores b { font: 700 24px var(--sans); color: var(--ink); } .bm-scores span { font-size: 13px; color: var(--ink-3); }
+.bm-scores li.lv-higher { border-left: 5px solid var(--ember); } .bm-scores li.lv-moderate { border-left: 5px solid var(--gold); } .bm-scores li.lv-lower { border-left: 5px solid var(--teal); }
+
+.bm-grid { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 760px) { .bm-grid { grid-template-columns: minmax(260px, 340px) minmax(0, 1fr); } .bm-stage { grid-row: span 2; } }
+@media (min-width: 1080px) { .bm-grid { grid-template-columns: 340px 230px minmax(0, 1fr); } .bm-stage { grid-row: auto; } }
+
+.bm-stage { text-align: center; border: 1px solid var(--line); border-radius: 20px; padding: 14px; background: radial-gradient(420px 360px at 50% 30%, var(--lav), transparent 70%), var(--surface); }
+.bm-svg { width: 100%; max-width: 320px; height: auto; --beat: 0.9s; cursor: pointer; }
+.bm-skin { fill: color-mix(in srgb, var(--violet) 7%, var(--surface)); stroke: color-mix(in srgb, var(--violet) 45%, transparent); stroke-width: 1.5; }
+
+.bm-artery, .bm-vein { fill: none; stroke-linecap: round; stroke-width: 2.6; stroke-dasharray: 7 6; opacity: .8; }
+.bm-artery { stroke: #c62839; animation: bm-flow var(--beat) linear infinite; }
+.bm-vein { stroke: #2b62c9; animation: bm-flow calc(var(--beat) * 1.8) linear infinite; }
+@keyframes bm-flow { to { stroke-dashoffset: -26; } }
+
+.bm-organ .bm-shape { fill: color-mix(in srgb, var(--oc) 34%, var(--surface)); stroke: var(--oc); stroke-width: 1.6; transition: filter .2s, stroke-width .2s; }
+.bm-organ { --oc: #8d879c; }
+.bm-fold { fill: none; stroke: var(--oc, #8d879c); stroke-width: 1.2; opacity: .8; }
+.bm-lumen { fill: var(--surface); }
+.bm-organ.sel .bm-shape { stroke-width: 3; filter: drop-shadow(0 0 7px var(--oc)); }
+.bm-beat { transform-box: fill-box; transform-origin: center; animation: bm-beat var(--beat) ease-in-out infinite; }
+@keyframes bm-beat { 0%, 100% { transform: scale(1); } 14% { transform: scale(1.2); } 28% { transform: scale(1); } 42% { transform: scale(1.12); } 60% { transform: scale(1); } }
+
+.st-outside { --oc: var(--ember); } .st-watch { --oc: var(--gold); } .st-ok { --oc: var(--teal); } .st-info { --oc: var(--violet); } .st-none { --oc: #8d879c; }
+.bm-organ.st-outside, .bm-organ.st-watch, .bm-organ.st-ok, .bm-organ.st-info, .bm-organ.st-none { color: var(--oc); }
+.bm-mark circle { fill: var(--oc); stroke: var(--surface); stroke-width: 2; } .bm-mark text { fill: #fff; font: 700 11px var(--sans); pointer-events: none; }
+.bm-mark.sel circle { stroke: var(--ink); stroke-width: 3; }
+
+.bm-stage.paused .bm-artery, .bm-stage.paused .bm-vein, .bm-stage.paused .bm-beat { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .bm-artery, .bm-vein, .bm-beat { animation: none; } .bm-pause { display: none; } }
+.bm-bpm, .bm-legend { font-size: 13.5px; color: var(--ink-3); margin: 8px 0 0; }
+.bm-legend .k { display: inline-block; width: 18px; height: 4px; border-radius: 4px; vertical-align: middle; margin: 0 5px 0 10px; } .bm-legend .art { background: #c62839; } .bm-legend .vein { background: #2b62c9; }
+.bm-pause { margin-top: 10px; width: auto; }
+
+.bm-list { list-style: none; margin: 0; padding: 0; counter-reset: bm; display: grid; gap: 6px; }
+.bm-list li { counter-increment: bm; }
+.bm-pick { width: 100%; min-height: 44px; display: flex; align-items: center; gap: 8px; text-align: left; padding: 8px 12px; border: 1px solid var(--line); border-left: 5px solid var(--oc); border-radius: 12px; background: var(--surface); color: var(--ink); font: 500 14.5px var(--sans); cursor: pointer; }
+.bm-pick::before { content: counter(bm); font: 700 11px var(--sans); color: #fff; background: var(--oc); border-radius: 99px; min-width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; }
+.bm-name { flex: 1; } .bm-tag { font-size: 12.5px; color: var(--oc); font-weight: 600; }
+.bm-pick[aria-pressed="true"] { background: var(--lav); border-color: var(--violet); border-left-color: var(--oc); }
+.bm-pick:focus-visible { outline: 3px solid var(--violet); outline-offset: 2px; }
+
+.bm-detail { border: 1px solid var(--line); border-radius: 18px; padding: 18px; background: var(--surface); box-shadow: var(--shadow); min-width: 0; }
+.bm-detail h3 { margin: 0 0 4px; font-size: 1.25rem; }
+.bm-state { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 99px; border: 1.5px solid var(--oc); color: var(--oc); font-weight: 600; font-size: 13.5px; }
+.bm-about { color: var(--ink-2); margin: 0 0 10px; } .bm-score b { font-size: 20px; }
+.bm-risk { background: var(--surface-2); border-radius: 12px; padding: 10px 14px; margin: 10px 0; font-size: 14.5px; } .bm-risk p { margin: 0 0 4px; } .bm-risk ul { margin: 0; padding-left: 18px; }
+.bm-rows { list-style: none; padding: 0; margin: 10px 0; }
+.bm-rows li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 2px 12px; padding: 9px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.bm-rows small { grid-column: 1 / -1; color: var(--ink-3); overflow-wrap: anywhere; } .bm-s { color: var(--oc); font-weight: 600; font-size: 13px; }
+.bm-links { font-size: 14.5px; margin: 10px 0 0; }
+
+.bm-you { margin-top: 18px; border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; background: var(--surface-2); }
+.bm-you h3 { margin: 0 0 8px; font-size: 1.05rem; }
+.bm-you dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 18px; margin: 0 0 10px; } .bm-you dt { color: var(--ink-3); } .bm-you dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 480px) { .bm-you dl { grid-template-columns: 1fr; } .bm-you dd { margin-bottom: 6px; } }
+
+/* the 3D anatomy: a dark stage in both themes, so the see-through body and the colours read well */
+.bm-grid.has3d { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .bm-grid.has3d { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } .bm-grid.has3d .bm-stage { grid-column: 1; grid-row: 1 / span 2; } .bm-grid.has3d .bm-list { grid-template-columns: 1fr 1fr; } }
+.bm-stage3 { background: radial-gradient(600px 520px at 50% 40%, #1d2350, #0a0b1c 72%); border-color: #2a2f63; color: #dfe3ff; }
+.bm3 { position: relative; height: clamp(440px, 68vh, 660px); overflow: hidden; border-radius: 14px; }
+.bm3-canvas { width: 100%; height: 100%; display: block; cursor: grab; touch-action: pan-y; }
+.bm3-canvas:active { cursor: grabbing; }
+.bm3-marks { position: absolute; inset: 0; pointer-events: none; }
+.bm3-mark { position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 99px; border: 1.5px solid rgba(255, 255, 255, .85); padding: 0; font: 700 11px/1 var(--sans); color: #0a0b1c; cursor: pointer; pointer-events: auto; background: #8d93bd; }
+.bm3-mark.st-outside { background: #ff7a45; } .bm3-mark.st-watch { background: #ffc43d; } .bm3-mark.st-ok { background: #36e0bd; } .bm3-mark.st-info { background: #b68cff; }
+.bm3-mark.sel { width: 22px; box-shadow: 0 0 0 3px #fff, 0 0 16px 6px rgba(255, 255, 255, .5); }
+.bm3-bar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 10px; }
+.bm3-btn { min-height: 36px; padding: 6px 12px; border-radius: 99px; border: 1px solid #464d8f; background: #151938; color: #e6e9ff; font: 500 13px var(--sans); cursor: pointer; }
+.bm3-btn:hover { background: #222856; }
+.bm3-btn[aria-pressed="true"] { background: #37408a; border-color: #8b96e8; }
+.bm3-btn:focus-visible, .bm3-mark:focus-visible { outline: 3px solid #9fb0ff; outline-offset: 2px; }
+.bm-stage3 .bm-bpm, .bm-stage3 .bm-legend, .bm3-hint { color: #b9bfe8; font-size: 13.5px; margin: 8px 0 0; }
+.bm-stage3 .bm-pause { margin-top: 0; }
+.bm3-loading { position: absolute; left: 0; right: 0; top: 45%; text-align: center; color: #c9ceff; font-size: 15px; }
+.bm3:not([data-ready]) .bm3-mark { visibility: hidden; }
+.bm3-credit { color: #9aa1cf; font-size: 12px; margin: 10px 8px 0; line-height: 1.45; }
