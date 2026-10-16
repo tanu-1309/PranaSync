@@ -1,0 +1,30 @@
+﻿parameter,name,unit,group,plausible low,plausible high,used by the risk model,direction rule per area (only these can push the class)
+age,Age,years,profile,0,120,yes,Heart and circulation: higher raises; Blood sugar (diabetes): higher raises; Blood pressure: higher raises
+sex_male,Sex,,profile,0,1,yes,Heart and circulation: higher raises
+fh_cardio,Family history of heart disease,0/1,profile,0,1,yes,Heart and circulation: higher raises
+fh_htn,Family history of high blood pressure,0/1,profile,0,1,yes,Blood pressure: higher raises
+fh_diabetes,Family history of diabetes,0/1,profile,0,1,yes,Blood sugar (diabetes): higher raises
+bmi,Body mass index,kg/m²,vitals,10,80,yes,Heart and circulation: higher raises; Blood sugar (diabetes): higher raises; Blood pressure: higher raises
+sbp,Systolic blood pressure,mmHg,vitals,60,260,yes,Heart and circulation: higher raises; Blood sugar (diabetes): higher raises; Blood pressure: higher raises
+dbp,Diastolic blood pressure,mmHg,vitals,30,160,yes,Heart and circulation: higher raises; Blood pressure: higher raises
+resting_hr,Resting heart rate,bpm,vitals,25,220,yes,Heart and circulation: higher raises; Blood pressure: higher raises
+fasting_glucose,Fasting glucose,mg/dL,blood sugar tests,30,700,yes,Heart and circulation: higher raises; Blood sugar (diabetes): higher raises
+hba1c,HbA1c,%,blood sugar tests,3,18,yes,Heart and circulation: higher raises; Blood sugar (diabetes): higher raises
+ldl,LDL cholesterol,mg/dL,cholesterol tests,10,500,yes,Heart and circulation: higher raises
+hdl,HDL cholesterol,mg/dL,cholesterol tests,5,200,yes,Heart and circulation: higher lowers; Blood sugar (diabetes): higher lowers
+total_chol,Total cholesterol,mg/dL,cholesterol tests,50,600,yes,Heart and circulation: higher raises
+triglycerides,Triglycerides,mg/dL,cholesterol tests,20,2000,yes,Heart and circulation: higher raises; Blood sugar (diabetes): higher raises
+steps,Daily steps,steps,activity tracker,0,60000,yes,Heart and circulation: higher lowers; Blood sugar (diabetes): higher lowers; Blood pressure: higher lowers
+active_minutes,Active minutes per day,min,activity tracker,0,1000,yes,Heart and circulation: higher lowers; Blood sugar (diabetes): higher lowers; Blood pressure: higher lowers
+sleep_hours,Sleep,h/night,activity tracker,0,24,yes,
+smoking,Smoking,0-2,habits,0,2,yes,Heart and circulation: higher raises; Blood sugar (diabetes): higher raises; Blood pressure: higher raises
+alcohol,Alcohol,drinks/week,habits,0,100,yes,Heart and circulation: higher raises; Blood pressure: higher raises
+exercise_sessions,Exercise sessions,per week,habits,0,30,yes,Heart and circulation: higher lowers; Blood sugar (diabetes): higher lowers; Blood pressure: higher lowers
+testosterone,Testosterone,ng/dL,other lab tests,1,2000,no (shown only),
+lh,LH (luteinizing hormone),mIU/mL,other lab tests,0.1,300,no (shown only),
+fsh,FSH (follicle-stimulating hormone),mIU/mL,other lab tests,0.1,300,no (shown only),
+lh_fsh_ratio,LH to FSH ratio,ratio,other lab tests,0.05,30,no (shown only),
+tsh,TSH (thyroid-stimulating hormone),mIU/L,other lab tests,0.01,150,no (shown only),
+vitamin_d,Vitamin D,ng/mL,other lab tests,3,250,no (shown only),
+egfr,eGFR (kidney function),mL/min,other lab tests,5,200,no (shown only),
+fasting_insulin,Fasting insulin,µIU/mL,other lab tests,0.5,500,no (shown only),
