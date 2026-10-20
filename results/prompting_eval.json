@@ -1,0 +1,35 @@
+{
+ "model": "openai:nvidia/nemotron-3-ultra-550b-a55b:free",
+ "prompts": 6,
+ "seconds": 966,
+ "summary": {
+  "zero": {
+   "n": 6,
+   "pass_all_checks": 0.0,
+   "valid_json": 1.0,
+   "numbers_from_facts": 0.167,
+   "safe": 0.167,
+   "uses_top_driver": 0.833,
+   "pass_and_top_driver": 0.0
+  },
+  "examples": {
+   "n": 6,
+   "pass_all_checks": 0.5,
+   "valid_json": 1.0,
+   "numbers_from_facts": 0.5,
+   "safe": 1.0,
+   "uses_top_driver": 0.833,
+   "pass_and_top_driver": 0.333
+  },
+  "examples+retry": {
+   "n": 6,
+   "pass_all_checks": 0.667,
+   "valid_json": 1.0,
+   "numbers_from_facts": 0.667,
+   "safe": 1.0,
+   "uses_top_driver": 1.0,
+   "pass_and_top_driver": 0.667
+  }
+ },
+ "note": "Nemotron stands in for MedGemma, which needs minutes per answer on this computer. Same prompts, same checks, examples taken only from the training half. A small test: read the differences as a direction, not a precise gain."
+}

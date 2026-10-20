@@ -1,0 +1,8 @@
+# Libraries for finetune/train_lora.py (a GPU machine). Versions are floors, not tested here: check the MedGemma model card for the versions it was released with.
+torch>=2.3
+transformers>=4.50
+datasets>=2.19
+peft>=0.11
+trl>=0.12
+accelerate>=0.30
+bitsandbytes>=0.43

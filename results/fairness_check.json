@@ -1,0 +1,218 @@
+{
+  "n": 900,
+  "groups": [
+    {
+      "area": "heart",
+      "sex": "female",
+      "age_band": "under 40",
+      "n": 186,
+      "small_group": false,
+      "with_recorded_label": 23,
+      "share_higher": 0.086,
+      "recall_moderate_or_higher": 1.0,
+      "false_alarm_higher": 0.012
+    },
+    {
+      "area": "heart",
+      "sex": "female",
+      "age_band": "40 to 59",
+      "n": 129,
+      "small_group": false,
+      "with_recorded_label": 48,
+      "share_higher": 0.349,
+      "recall_moderate_or_higher": 0.958,
+      "false_alarm_higher": 0.16
+    },
+    {
+      "area": "heart",
+      "sex": "female",
+      "age_band": "60 and over",
+      "n": 158,
+      "small_group": false,
+      "with_recorded_label": 58,
+      "share_higher": 0.19,
+      "recall_moderate_or_higher": 0.966,
+      "false_alarm_higher": 0.07
+    },
+    {
+      "area": "heart",
+      "sex": "male",
+      "age_band": "under 40",
+      "n": 141,
+      "small_group": false,
+      "with_recorded_label": 15,
+      "share_higher": 0.085,
+      "recall_moderate_or_higher": 1.0,
+      "false_alarm_higher": 0.032
+    },
+    {
+      "area": "heart",
+      "sex": "male",
+      "age_band": "40 to 59",
+      "n": 144,
+      "small_group": false,
+      "with_recorded_label": 51,
+      "share_higher": 0.236,
+      "recall_moderate_or_higher": 0.922,
+      "false_alarm_higher": 0.108
+    },
+    {
+      "area": "heart",
+      "sex": "male",
+      "age_band": "60 and over",
+      "n": 142,
+      "small_group": false,
+      "with_recorded_label": 52,
+      "share_higher": 0.296,
+      "recall_moderate_or_higher": 0.904,
+      "false_alarm_higher": 0.144
+    },
+    {
+      "area": "diabetes",
+      "sex": "female",
+      "age_band": "under 40",
+      "n": 186,
+      "small_group": false,
+      "with_recorded_label": 16,
+      "share_higher": 0.097,
+      "recall_moderate_or_higher": 1.0,
+      "false_alarm_higher": 0.024
+    },
+    {
+      "area": "diabetes",
+      "sex": "female",
+      "age_band": "40 to 59",
+      "n": 129,
+      "small_group": false,
+      "with_recorded_label": 2,
+      "share_higher": 0.078,
+      "recall_moderate_or_higher": 1.0,
+      "false_alarm_higher": 0.063
+    },
+    {
+      "area": "diabetes",
+      "sex": "female",
+      "age_band": "60 and over",
+      "n": 158,
+      "small_group": false,
+      "with_recorded_label": 36,
+      "share_higher": 0.272,
+      "recall_moderate_or_higher": 1.0,
+      "false_alarm_higher": 0.066
+    },
+    {
+      "area": "diabetes",
+      "sex": "male",
+      "age_band": "under 40",
+      "n": 141,
+      "small_group": false,
+      "with_recorded_label": 9,
+      "share_higher": 0.078,
+      "recall_moderate_or_higher": 0.889,
+      "false_alarm_higher": 0.023
+    },
+    {
+      "area": "diabetes",
+      "sex": "male",
+      "age_band": "40 to 59",
+      "n": 144,
+      "small_group": false,
+      "with_recorded_label": 17,
+      "share_higher": 0.118,
+      "recall_moderate_or_higher": 0.941,
+      "false_alarm_higher": 0.047
+    },
+    {
+      "area": "diabetes",
+      "sex": "male",
+      "age_band": "60 and over",
+      "n": 142,
+      "small_group": false,
+      "with_recorded_label": 38,
+      "share_higher": 0.338,
+      "recall_moderate_or_higher": 1.0,
+      "false_alarm_higher": 0.106
+    },
+    {
+      "area": "blood_pressure",
+      "sex": "female",
+      "age_band": "under 40",
+      "n": 186,
+      "small_group": false,
+      "with_recorded_label": 0,
+      "share_higher": 0.0,
+      "recall_moderate_or_higher": null,
+      "false_alarm_higher": 0.0
+    },
+    {
+      "area": "blood_pressure",
+      "sex": "female",
+      "age_band": "40 to 59",
+      "n": 129,
+      "small_group": false,
+      "with_recorded_label": 32,
+      "share_higher": 0.194,
+      "recall_moderate_or_higher": 0.969,
+      "false_alarm_higher": 0.082
+    },
+    {
+      "area": "blood_pressure",
+      "sex": "female",
+      "age_band": "60 and over",
+      "n": 158,
+      "small_group": false,
+      "with_recorded_label": 62,
+      "share_higher": 0.57,
+      "recall_moderate_or_higher": 0.984,
+      "false_alarm_higher": 0.323
+    },
+    {
+      "area": "blood_pressure",
+      "sex": "male",
+      "age_band": "under 40",
+      "n": 141,
+      "small_group": false,
+      "with_recorded_label": 0,
+      "share_higher": 0.0,
+      "recall_moderate_or_higher": null,
+      "false_alarm_higher": 0.0
+    },
+    {
+      "area": "blood_pressure",
+      "sex": "male",
+      "age_band": "40 to 59",
+      "n": 144,
+      "small_group": false,
+      "with_recorded_label": 57,
+      "share_higher": 0.264,
+      "recall_moderate_or_higher": 0.947,
+      "false_alarm_higher": 0.149
+    },
+    {
+      "area": "blood_pressure",
+      "sex": "male",
+      "age_band": "60 and over",
+      "n": 142,
+      "small_group": false,
+      "with_recorded_label": 45,
+      "share_higher": 0.528,
+      "recall_moderate_or_higher": 1.0,
+      "false_alarm_higher": 0.34
+    }
+  ],
+  "stability": {
+    "heart": {
+      "class_unchanged": 0.888,
+      "lower_to_higher_or_back": 0.002
+    },
+    "diabetes": {
+      "class_unchanged": 0.938,
+      "lower_to_higher_or_back": 0.002
+    },
+    "blood_pressure": {
+      "class_unchanged": 0.798,
+      "lower_to_higher_or_back": 0.023
+    }
+  },
+  "note": "Development check on the practice records the model learned from; not external validation."
+}
