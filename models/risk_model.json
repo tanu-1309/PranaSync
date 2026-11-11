@@ -1,0 +1,128 @@
+{
+ "areas": {
+  "heart": {
+   "prevalence": 0.2744,
+   "cut_moderate": 0.2196,
+   "cut_higher": 0.6,
+   "importance": {
+    "age": 0.48427859139579466,
+    "sex_male": 0.006153811551581245,
+    "fh_cardio": 0.0,
+    "bmi": 0.32977576599579617,
+    "sbp": 0.703316438973444,
+    "dbp": 0.4798610357119035,
+    "resting_hr": 0.09603232439096422,
+    "fasting_glucose": 0.002709581393480392,
+    "hba1c": 0.0439120522207566,
+    "ldl": 0.36412584722157076,
+    "hdl": 0.06130757292903807,
+    "total_chol": 0.1848408132921292,
+    "triglycerides": 0.008688069595956964,
+    "steps": 0.05352621541433395,
+    "active_minutes": 0.08202181844517696,
+    "smoking": 0.021654802276329415,
+    "alcohol": 0.18010717015349834,
+    "exercise_sessions": 0.29957206699369726
+   },
+   "effect_cuts": [
+    0.0856995115225676,
+    0.44904496441866015
+   ],
+   "label_definition": "history or medicines in the workbook mention high cholesterol or a heart or stroke condition",
+   "complete_score_range": [
+    0.0013,
+    0.9197
+   ]
+  },
+  "diabetes": {
+   "prevalence": 0.1311,
+   "cut_moderate": 0.1049,
+   "cut_higher": 0.3,
+   "importance": {
+    "age": 0.4879362785828775,
+    "bmi": 1.576969183263944,
+    "fh_diabetes": 0.0,
+    "fasting_glucose": 1.0143472745643642,
+    "hba1c": 0.715880094440484,
+    "triglycerides": 0.07668370045057954,
+    "hdl": 0.003208107058248655,
+    "sbp": 0.0026304978130607666,
+    "steps": 0.0037222624080069026,
+    "active_minutes": 0.007018274147936715,
+    "exercise_sessions": 0.00882186961152915,
+    "smoking": 0.0642433313957997
+   },
+   "effect_cuts": [
+    0.031487476852332844,
+    1.0224204771181646
+   ],
+   "label_definition": "history or medicines in the workbook mention diabetes or prediabetes",
+   "complete_score_range": [
+    0.0006,
+    0.9887
+   ]
+  },
+  "blood_pressure": {
+   "prevalence": 0.2178,
+   "cut_moderate": 0.1742,
+   "cut_higher": 0.4791,
+   "importance": {
+    "age": 1.529757045900546,
+    "bmi": 0.02047636327035089,
+    "fh_htn": 0.005930810810930184,
+    "sbp": 0.10658615632196046,
+    "dbp": 1.6579013497314423,
+    "resting_hr": 0.16513953522473285,
+    "alcohol": 0.0037065976171159302,
+    "smoking": 0.0,
+    "steps": 0.025764430184492686,
+    "active_minutes": 0.015586230390488374,
+    "exercise_sessions": 0.07689009594548966
+   },
+   "effect_cuts": [
+    0.03599610206188607,
+    1.0037033000459983
+   ],
+   "label_definition": "history or medicines in the workbook mention high blood pressure",
+   "complete_score_range": [
+    0.0014,
+    0.9427
+   ]
+  }
+ },
+ "n_patients": 900,
+ "copies": 4,
+ "development_check": {
+  "heart": {
+   "complete": 0.849,
+   "profile_plus_one_document": {
+    "vitals": 0.791,
+    "blood sugar tests": 0.681,
+    "cholesterol tests": 0.733,
+    "activity tracker": 0.687,
+    "habits": 0.785
+   }
+  },
+  "diabetes": {
+   "complete": 0.962,
+   "profile_plus_one_document": {
+    "vitals": 0.874,
+    "blood sugar tests": 0.94,
+    "cholesterol tests": 0.721,
+    "activity tracker": 0.694,
+    "habits": 0.699
+   }
+  },
+  "blood_pressure": {
+   "complete": 0.908,
+   "profile_plus_one_document": {
+    "vitals": 0.905,
+    "blood sugar tests": 0.774,
+    "cholesterol tests": 0.774,
+    "activity tracker": 0.769,
+    "habits": 0.766
+   }
+  }
+ },
+ "note": "Development check only (AUC, 5-fold by patient). Not shown to patients. Labels are recorded diagnoses/treatments, not future outcomes."
+}
