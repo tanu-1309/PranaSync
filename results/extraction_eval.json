@@ -1,0 +1,86 @@
+{
+ "method": {
+  "recall": "share of true values found",
+  "precision": "share of returned values that are right",
+  "f1": "balance of the two",
+  "invented": "wrong or unrequested values returned (safety count)"
+ },
+ "documents_per_kind": 20,
+ "model": "openai:nvidia/nemotron-3-ultra-550b-a55b:free",
+ "results": {
+  "easy": {
+   "patterns": {
+    "documents": 20,
+    "true_values": 90,
+    "returned": 90,
+    "correct": 90,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "invented": 0
+   },
+   "patterns_plus_nemotron": {
+    "documents": 20,
+    "true_values": 90,
+    "returned": 90,
+    "correct": 90,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "invented": 0
+   }
+  },
+  "hard": {
+   "patterns": {
+    "documents": 20,
+    "true_values": 83,
+    "returned": 40,
+    "correct": 40,
+    "recall": 0.482,
+    "precision": 1.0,
+    "f1": 0.65,
+    "invented": 0
+   },
+   "patterns_plus_nemotron": {
+    "documents": 20,
+    "true_values": 83,
+    "returned": 83,
+    "correct": 83,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "invented": 0
+   }
+  },
+  "all": {
+   "patterns": {
+    "documents": 40,
+    "true_values": 173,
+    "returned": 130,
+    "correct": 130,
+    "recall": 0.751,
+    "precision": 1.0,
+    "f1": 0.858,
+    "invented": 0
+   },
+   "patterns_plus_nemotron": {
+    "documents": 40,
+    "true_values": 173,
+    "returned": 173,
+    "correct": 173,
+    "recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "invented": 0
+   }
+  }
+ },
+ "nemotron": {
+  "calls": 40,
+  "failed_calls": 0,
+  "values_added": 43,
+  "median_seconds": 5.3,
+  "slowest_seconds": 16.2
+ },
+ "decision": "Use the second reader: recall and F1 rose and no invented values were added."
+}
