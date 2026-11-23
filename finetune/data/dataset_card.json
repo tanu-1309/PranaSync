@@ -1,0 +1,31 @@
+{
+ "train": 2082,
+ "validation": 224,
+ "by_task": {
+  "risk_explain": {
+   "train": 639,
+   "validation": 61
+  },
+  "insight_json": {
+   "train": 459,
+   "validation": 41
+  },
+  "extract_values": {
+   "train": 810,
+   "validation": 90
+  },
+  "safety": {
+   "train": 33,
+   "validation": 3
+  },
+  "grounded_answer": {
+   "train": 141,
+   "validation": 29
+  }
+ },
+ "numbers_in_every_answer_come_from_the_prompt": true,
+ "answers_written_by_a_language_model": false,
+ "people": "synthetic practice records",
+ "clinician_reviewed": false,
+ "knowledge_sources": 23
+}
