@@ -5,7 +5,7 @@ COMP 8967 · Business 2: Prana Chain · University of Windsor · Team 8: Uday Ku
 **PranaSync is a patient health-record portal that explains a person's own data in plain words. It never diagnoses and never shows a percentage chance of disease.**
 Version 2 (this folder) is the current product. Version 1 (the week-8 checkpoint) is kept unchanged in `../PranaSync_AI`.
 
-![Home after sign-in](docs/report_screenshots/10_home_top.png)
+(docs/report_screenshots/Screenshot 2026-12-07 043202.png)
 
 ## What it does
 
